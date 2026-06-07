@@ -138,7 +138,7 @@ a#a1 {
     margin-right: 20px;
 }
 
-.section_1 {
+.section_1, .section_2 {
     background-color: darkgoldenrod;
     width: 100%;
     height: 100vh;
@@ -146,30 +146,30 @@ a#a1 {
     justify-content: space-between;    
 }
 
-.section_1_img {
+.section_1_img, .section_2_img {
     background-color: blueviolet;
     display: flex;
     justify-content: end;
     width: 800px;
 }
 
-.section_1_img img {
+.section_1_img img, .section_2_img img {
     width: 90%;
     height: 95vh;
 }
 
-.section_1_box {
+.section_1_box, .section_2_box {
     width: 600px;
     padding-top: 50px;
     background-color: cadetblue;
     padding-left: 100px;
 }
 
-.section_1_box h1, .section_1_box p, .section_1_box button {
+.section_1_box h1, .section_1_box p, .section_1_box button, .section_2_box h1, .section_2_box p, .section_2_box button {
     margin-top: 50px;
 }
 
-.section_1_box button {
+.section_1_box button, .section_2_box button {
     color: blue;
     background-color: coral;
     border: none;
