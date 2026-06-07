@@ -5,33 +5,38 @@
 }
 
 body {
-    background-color: aqua;
+    background-color: black;
     height: 200vh;
+    font-family: 'Inter', sans-serif;
+    user-select: none;
 }
 
 .nav_outer {
     width: 100%;
     height: 60px;
-    background-color: ghostwhite;
     display: flex;
     justify-content: center;
 }
 
 .nav_main {
-    background-color: greenyellow;
+    background-color: rgba(43, 43, 43, 0.868);
     width: 95%;
     display: flex;
     justify-content: space-between;
     position: fixed;
     height: 60px;
+    border-radius: 0px 0px 20px 20px;
 }
 
 .nav_left {
-    background-color: red;
     width: 60%;
     height: 100%;
     display: flex;
     align-items: center;
+}
+
+.nav_left p {
+    color: white;
 }
 
 hr#hr1 {
@@ -48,7 +53,6 @@ hr#hr1 {
 .nav_left a {
     color: white;
     text-decoration: none;
-    background-color: orange;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -59,29 +63,45 @@ hr#hr1 {
     padding-right: 14px;
 }
 
+.nav_left a:hover {
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+}
+
 a#a1 {
-    color: blue;
     margin-left: 20px;
 }
 
 .nav_sub {
     display: flex;
-    background-color: grey;
     height: 75%;
     border-radius: 10px;
     align-items: center;
     justify-content: center;
     padding-left: 14px;
     padding-right: 14px;
+    color: white;
+    z-index: 1;
+}
+
+.nav_sub:hover {
+    background-color: white;
+    color: black;
+    z-index: 1;
 }
 
 .nav_sub a {
-    color: black;
     background-color: transparent;
     border-radius: 0px;
     margin-left: -10px;
-
+    z-index: 99;
 }
+.nav_sub a:hover {
+    background-color: transparent;
+    color: black;
+}
+
 
 .nav_main img {
     width: 24px;
@@ -90,7 +110,6 @@ a#a1 {
 
 .nav_right {
     width: 30%;
-    background-color: yellow;
     height: 100%;
     display: flex;
     align-items: center;
@@ -98,7 +117,6 @@ a#a1 {
 }
 
 .nav_right_img {
-    background-color: aliceblue;
     height: 75%;
     display: flex;
     align-items: center;
@@ -108,14 +126,22 @@ a#a1 {
     border-radius: 50%;
 }
 
+.nav_right_img:hover {
+    background-color: white;
+    transition: 0.5s;
+}
+
 .nav_right_img_spl {
-    background-color: aliceblue;
     width: 45px;
     height: 75%;
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: 50%;
+}
+
+.nav_right_img_spl:hover {
+    background-color: white;
 }
 
 .nav_right_img_spl img {
@@ -139,7 +165,6 @@ a#a1 {
 }
 
 .section_1, .section_2, .section_3 {
-    background-color: darkgoldenrod;
     width: 100%;
     height: 100vh;
     display: flex;
@@ -151,7 +176,6 @@ a#a1 {
 }
 
 .section_1_img, .section_2_img, .section_3_boxes {
-    background-color: blueviolet;
     display: flex;
     justify-content: end;
     width: 800px;
@@ -165,25 +189,29 @@ a#a1 {
 .section_1_box, .section_2_box, .section_3_box {
     width: 600px;
     padding-top: 50px;
-    background-color: cadetblue;
     padding-left: 100px;
 }
 
 .section_1_box h1, .section_1_box p, .section_1_box button, .section_2_box h1, .section_2_box p, .section_2_box button, .section_3_box h1, .section_3_box p {
     margin-top: 50px;
+    color: white;
 }
 
 .section_1_box button, .section_2_box button {
-    color: blue;
-    background-color: coral;
+    background-color: white;
+    color: black;
     border: none;
     width: 300px;
     height: 70px;
     border-radius: 10px;
+    transition: 0.5s;
+}
+.section_1_box button:hover, .section_2_box button:hover {
+    transform: scale(1.1);
+    transition: 0.5s;
 }
 
 .section_3_boxes {
-    background-color: darkgrey;
     margin-top: 100px;
     display: flex;
     flex-direction: column;
@@ -194,17 +222,23 @@ a#a1 {
 .boxes_col img {
     width: 200px;
     height: 150px;
+    transition: 0.5s;
     border-radius: 10px;
 }
 
+.boxes_col img:hover {
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
 .boxes_col button {
-    border-radius: 10px;
+    border-radius: 15px;
     border: none;
 }
 
 .footer {
     height: 150px;
-    background-color: green;
+    background-color: #222222;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -219,4 +253,21 @@ a#a1 {
 .footer_terms a {
     text-decoration: none;
     padding-left: 15px;
+    color: skyblue;
+}
+
+.footer p {
+    color: rgb(100, 154, 175);
+}
+
+.section_1_box h1, .section_2_box h1, .section_3_box h1 {
+    font-size: 42px;
+}
+
+.section_1_box p, .section_2_box p , .section_3_box p {
+    font-size: 18px;
+}
+
+.section_1_box button, .section_2_box button {
+    font-size: 22px;
 }
