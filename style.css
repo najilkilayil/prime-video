@@ -138,7 +138,7 @@ a#a1 {
     margin-right: 20px;
 }
 
-.section_1, .section_2 {
+.section_1, .section_2, .section_3 {
     background-color: darkgoldenrod;
     width: 100%;
     height: 100vh;
@@ -146,7 +146,11 @@ a#a1 {
     justify-content: space-between;    
 }
 
-.section_1_img, .section_2_img {
+.section_3 {
+    height: 80vh;
+}
+
+.section_1_img, .section_2_img, .section_3_boxes {
     background-color: blueviolet;
     display: flex;
     justify-content: end;
@@ -158,14 +162,14 @@ a#a1 {
     height: 95vh;
 }
 
-.section_1_box, .section_2_box {
+.section_1_box, .section_2_box, .section_3_box {
     width: 600px;
     padding-top: 50px;
     background-color: cadetblue;
     padding-left: 100px;
 }
 
-.section_1_box h1, .section_1_box p, .section_1_box button, .section_2_box h1, .section_2_box p, .section_2_box button {
+.section_1_box h1, .section_1_box p, .section_1_box button, .section_2_box h1, .section_2_box p, .section_2_box button, .section_3_box h1, .section_3_box p {
     margin-top: 50px;
 }
 
@@ -176,4 +180,43 @@ a#a1 {
     width: 300px;
     height: 70px;
     border-radius: 10px;
+}
+
+.section_3_boxes {
+    background-color: darkgrey;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+.boxes_col img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+.boxes_col button {
+    border-radius: 10px;
+    border: none;
+}
+
+.footer {
+    height: 150px;
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer img {
+    width: 100px;
+    height: 32px;
+}
+
+.footer_terms a {
+    text-decoration: none;
+    padding-left: 15px;
 }
